@@ -12,4 +12,6 @@ For each input group, select just the first two cells of a row/column in desired
 
 ## Limitations and interactions
 
+`extend` automatically extends two cells into a straight ray, for convenience. For a variation of the rule where it applies to freely drawn lines in the grid, modify the code to just accept the `cells` as-is.
+
 ## Implementation notes
