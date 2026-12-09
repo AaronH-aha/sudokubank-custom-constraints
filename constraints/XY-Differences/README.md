@@ -6,7 +6,7 @@ Negative constraint (optional): all possible diamonds are given.
 
 ## SudokuBank use
 
-For each input group, all "line-adjacent" pair of cells that are also orthogonally adjacent in the grid will have diamonds placed on them. This can be tricky to use, but the simplest thing would be to have one input group of two cells for each diamond.
+For each input group, all "line-adjacent" pair of cells that are also orthogonally adjacent in the grid will have diamonds placed on them. This can be tricky to use, but the simplest thing would be to have one input group of two orthogonally-adjacent cells for each diamond.
 
 The negative constraint is applied ONLY IF the custom constraint has a value of `-1`.
 
@@ -23,6 +23,8 @@ During the setting process of your own puzzles, it's recommended that you DON'T 
 * ["Campobasso" by glum_hippo](https://sudokubank.com/setter#puzzle=eNqVVl9v2zYQ_yqasAcZUBRbkm3VRRZ0zdZ1RVsgDooNtrHSEi1xk0VNpJIohr_77o6i7LR9WF9Oxzve8fi7P-LBrdunp5LfdTV3F-6yzeQ_reu797xRQlbuIvLdB5Hpwl288N2Ci7zQxKa8LJW7OLgTf4Kfe1a2nLYL9UbcczDVTcuPR9gqK6UbJioNBquDKzI4Kb3YP-Y7GT5uL7Ypf1JbOFSbIF63Sss9rDOmGfrmFduWPDMefbv8VTZLWUKgVq7SRtR6KdsmRTe7tko13MHR8h3vvJqJZuQc1pXjNFy3TeX8vvz4IYDIRJWLndkQaLmUjeaZNxq9XFfHdbWuSq6dWiqh4VbKuXIq_uAsufbQk6jqVgd5I9taBbuS6fes9rwDgXMcOVc_4SbHKXhZA6AByQM8SHnEj4I9GFCAI9wKBM81h267pcgrOPHj9m-e9sf83NHB1mPeiKx3uHYh8kLmsmLl2h35uA01EMUp_qBgyjsDZORcO2vXqteus4BlxXNmljacMyzvGiHPwcRIS1FxiHNlbhsEwbPwGvmgPBPP18pUlu2-svpNsBNV5hl_PXiUFw557ggzvA7qA1GlZZtxg-TIwPfyLL0r2sW0Nx75eCz62dikip3j_WCyR5WrTu4uJqP-ahmHy_E-D4FFxbpYOSuqO6u3IG7oJqsdK9VJaY1RCZeUzS8sLTxvxR9rSC1DbH26qdrYsiGQlXN97aw2tk4Q_NFgDqUrB5hOXRY0_N9WNNz7_Mefzo3Y7XjDq5Q7Px7OTjt-9h2079MCx2Ww03cefafDCBzvPdNFwLbKe3QuSHbl4BZizhwZ-1P1urYRX9Xik50iE99tFVdvqFFsv5q2-Y3d80-UAndhMOsVr8oH1qlPQgno9i90NEcM4HBtWK3GwdSfBNONT1xI3GTgwkEbDVw4aKOBiwctcuNBOx78xYNtPOybD1xC3HTgZoN2OnAomw7cbNCeuHjQGm4-aJNnHPrb-Gb0Igib47OV75Zsy0sYhc_qQLkwlJ9N4X0cs4tyXzBWnE1hqfZci3RZMFh_9zA-y5MiDwv3Fkumykv09lXuQsTX5mP49rno8afsWKQRK4uyRbbHhnCltcEvOccMs0dywKfhCsaPtiUqIf6S1fgf5DVrmMZIle6w_A6uCX0RT4c_4jgIT_9EWByP_x_zskurC867di5PmNOP80bkAv6U34n4N_0nrGNP05P_W54T5t-dzYzvWFtqa2-bsbFreAZgIkNKT-iPKZlIxz2dEA2JRqQ1khjTEKLtpC8Bo42JUqsRHfd0RnRO2hnaRubcGe008jmVjqEJlU9C2oS0CXlI0DZG25ginBKdEZ0TTXp-QvIJ7TF8iLZTtI1oT0TyiOKPKP6Y6LTnQ6LGA9nO0HZGkcwozjnRpKcJSRJTuERNERNWc7RNyFtCnuc9jUgSkc-IJDFRGiAGq8RgFRIakWkEijmmCGOKMDaNQ7RvKrR9Ye47o_2mKQ2dkdXctCPRGcmNBNrsSG2RNewBHlo3fd3hv_lOynKpsct6gf09wCDzzdR4toUkWGxHfFWad-sHtsfCXruv2b6WW6aUhEfMtnNyeFb8VYi6xvYye2_bkiuu0dVeZmj2qtWoblBBoyqFo3LZdKD7mSk-mH75PLbtMzSA-7YBvi1Z40JsmVB1yTrcMUxT-3cGawH_6pPg7bebFlAbbnnDzS-VBpVbaF2rxeVlKXMBdkxpfE1l_PKWca3gcQXvQFba1eUTDCgOz5OivhbZ1Xg8fhe9xrkGj5sUXrp3LH-b4e0noIJCh8-EaLg5_gdtDcWU) on [LMD](https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000K3C) (positive constraint only, no negative constraint, irregular regions)
 
 ## Limitations and interactions
+
+I think there's a variant where the difference cell is the last (instead of first) digit in a row/column. Not tested yet, but I think that only requires modifying the code to use `line.at(-1)` (instead of `line.at(0)`).
 
 ## Implementation notes
 
