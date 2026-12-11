@@ -34,4 +34,4 @@ I think there's a variant where the difference cell is the last (instead of firs
 
 ## Implementation notes
 
-Note: "XY-Differences III" and "IV" are interesting because they benefit from the `Sequence` addition (i.e. logical solver gets stuck without that additional logic). That extra logic does assume that digits can't repeat in a row/column, so if that doesn't apply in your puzzle, you'd have to disable that part of the code.
+Note: "XY-Differences III", "IV" and "2021 German Sudoku Championship" are interesting because they benefit from the `Sequence` addition (i.e. logical solver gets stuck without that additional logic). That extra logic does assume that digits can't repeat in a row/column, so if that doesn't apply in your puzzle, you'd have to disable that part of the code.
